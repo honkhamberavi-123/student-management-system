@@ -1,0 +1,62 @@
+<h2>Student Details</h2>
+<hr />
+<h3>Name: {{ studentname }}</h3>
+<h3>Age: {{ studentage }}</h3>
+<h3>City: {{ studentcity }}</h3>
+<h3>State: {{ studentstate }}</h3>
+<h3>Country: {{ studentcountry }}</h3>
+<h3>Course: {{ studentCourse }}</h3>
+
+<h2>Event Binding Practical</h2>
+
+<button (click)="message = 'Welcome to Angular Event Binding'">Click Me</button>
+<h3>{{ message }}</h3>
+
+<h2>Property Binding Practical</h2>
+
+<h2>Counter Application</h2>
+
+<h1>Count: {{ count }}</h1>
+
+<button (click)="increaseCount()">Increase</button>
+
+<button (click)="decreaseCount()">Decrease</button>
+
+<button (click)="resetCount()">Reset</button>
+
+<hr />
+<button (click)="isVisible = !isVisible">Show / Hide Details</button>
+<div *ngIf="isVisible; else noDetails">
+  <h2>Student Details</h2>
+
+  <div *ngFor="let student of students">
+    <h3>ID: {{ student.id }}</h3>
+    <h3>Name: {{ student.name }}</h3>
+    <h3>Age: {{ student.age }}</h3>
+    <h3>City: {{ student.city }}</h3>
+  </div>
+</div>
+
+<ng-template #noDetails>
+  <h2>No Student Details Available</h2>
+</ng-template>
+<hr>
+<h2>Student Grade System</h2>
+<div [ngSwitch]="studentGrade">
+    <h3 *ngSwitchCase="'A'">Excellent performance</h3>
+    <h3 *ngSwitchCase="'B'">Good performance</h3>
+    <h3 *ngSwitchCase="'C'">Average performance</h3>
+    <h3 *ngSwitchDefault>Invalid Grade</h3>
+</div>
+
+<button (click)="isVisible = !isVisible">Show/ Hide Details</button>
+<div *ngif="isVisible">
+  <h2>*ngif Practical</h2>
+  <div *ngif="let student of students">
+    <h3>ID:{{ student.id }}</h3>
+    <h3>Name:{{ student.name }}</h3>
+    <h3>Age:{{ student.age }}</h3>
+    <h3>City:{{ student.city }}</h3>
+    <hr />
+  </div>
+</div>

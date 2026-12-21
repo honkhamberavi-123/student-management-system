@@ -1,0 +1,52 @@
+
+.student-form {
+  width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #f4f7fc;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #ccc;
+  font-family: Arial, sans-serif;
+}
+
+.student-form h2 {
+  text-align: center;
+  color: #234;
+  margin-bottom: 25px;
+}
+
+.student-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.student-form input:not([type="radio"]),
+.student-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.gender {
+  margin-top: 10px;
+}
+
+.gender label {
+  display: inline;
+  margin-right: 20px;
+}
+
+.student-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

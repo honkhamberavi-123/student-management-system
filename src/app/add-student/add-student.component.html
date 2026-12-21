@@ -1,0 +1,36 @@
+<div class="student-form">
+  <h2>Add New Student</h2>
+
+  <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+    <label>Student Name</label>
+    <input type="text" formControlName="name" />
+
+    <label>Email</label>
+    <input type="email" formControlName="email" />
+
+    <label>Mobile</label>
+    <input type="text" formControlName="mobile" />
+
+    <label>Age</label>
+    <input type="number" formControlName="age" />
+
+    <label>City</label>
+    <input type="text" formControlName="city" />
+
+    <label>Course</label>
+    <select formControlName="course">
+      <option value="">Select Course</option>
+      <option value="Angular">Angular</option>
+      <option value="React">React</option>
+      <option value="Node JS">Node JS</option>
+    </select>
+
+    <label>Gender</label>
+    <div>
+      <input type="radio" value="Male" formControlName="gender" /> Male
+      <input type="radio" value="Female" formControlName="gender" /> Female
+    </div>
+
+    <button type="submit">Add Student</button>
+  </form>
+</div>
